@@ -9,7 +9,7 @@
 6. [Version Control](#Version-Control)
 7. [Clean Code](#Clean-Code)
 8. [Styles](#Styles)
-9. [Consistent HTML properties](#Consistent HTML properties)
+9. [Consistent HTML properties](#Consistent-HTML-properties)
 10. [Bronnen](#Bronnen)
 
 ### Basic rules
