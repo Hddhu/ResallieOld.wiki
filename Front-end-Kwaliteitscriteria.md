@@ -2,11 +2,15 @@
 
 ## Table of Content
 1. [Basic Rules](#Basic-rules)
-2. [Naming](#Naming)
-3. [Folder Structure](#Folder-structure)
-4. [Version Control](#Version-Control)
-5. [Clean Code](#Clean-Code)
-6. [Styles](#Styles)
+2. [JSX](#JSX)
+3. [Tags](#Tags)
+4. [Naming](#Naming)
+5. [Folder Structure](#Folder-structure)
+6. [Version Control](#Version-Control)
+7. [Clean Code](#Clean-Code)
+8. [Styles](#Styles)
+9. [Consistent HTML properties](#Consistent HTML properties)
+10. [Bronnen](#Bronnen)
 
 ### Basic rules
 - **Always** use `functional` based components instead of `class` based 
@@ -21,7 +25,6 @@
 - Use self-close tags that have no children
 - If your component had multi-line properties, close its tag on a new line
 
-
 ### Naming
 - File- and component name need to be identical
 - **Always** use `lowerCamelCase` for naming folders  
@@ -33,7 +36,6 @@
 - Front-end code is in a `src/`directory 
 - Within `src/` all React components are inside a `components/` directory 
 - Additional files such as stylesheets, tests or static assets are grouped together in subdirections 
-
 
 ### Version Control
 - Userstories have their own branch
