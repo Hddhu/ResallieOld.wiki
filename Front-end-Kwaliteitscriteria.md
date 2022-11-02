@@ -26,10 +26,8 @@
 - File- and component name need to be identical
 - **Always** use `lowerCamelCase` for naming folders  
 - **Always** use `PascalCase` for naming files and React components
+- **Alway** use `camelCase`for naming css
 - All folders, files, variables and classnames are in English
-
-#### CSS naming convention
-- Use camelCase
 
 ### Folder structure
 - Front-end code is in a `src/`directory 
